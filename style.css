@@ -1,0 +1,44 @@
+.board_container{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-content: stretch;
+    margin: 16px;
+    width: 1000px;
+    height: 1000px;
+}
+
+.line{
+    display:flex;
+    justify-content: space-evenly;
+    flex:1 1 auto;
+    background-color: white;
+}
+
+.tile{
+    padding:auto;
+    flex:auto;
+    width:auto;
+
+}
+
+.tile.hovered,
+.tile.painted{
+    background-color:black;
+}
+
+
+
+.reset{
+    font-size:36px;
+    font-weight: 800;
+    width: 300px;
+    border: 16px solid;
+    border-color: red;
+    color:red;
+    background-color:orange;
+}
+
+.threshold{
+    padding:0 20px;
+}
